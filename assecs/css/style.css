@@ -1,11 +1,61 @@
-.ofertas img {
-    width: 90%;
-    height: 80%;
+@import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&display=swap');
+
+* {
+     font-family: "BJCree", serif;;
 }
 
-#bordacard1,
-#bordacard2,
-#bordacard3 {
+#logocabecalho67 {
+    width: 300px;
+    height: 180px;
+}
+#logocabecalho67  {
+ display: flex;
+ margin: 0 auto;
+}
+
+header {
+    background-color: #a8b18a;
+}
+
+body {
+    background-color: #dad7cd !important;
+}
+
+#card1,
+#card2,
+#card3 {
     border-radius: 25px;
 }
+.ofertas {
+    margin-left: 6%;
+    
+}
+.ofertas button {
+    border-radius: 20px;
+    background-color: #344e41;
+}
+.textoofertas{
+    padding: 6%;
+}
+.motivacaofoto img {
+    width: 1246px;
+    height: 447px;
+    margin-top: 110px;
+}
 
+.imagemfooter {
+    display: flex;
+    margin: 0 auto;
+    width: 300px;
+    height: 180px;
+}
+
+#rodape {
+    background-color: #a8b18a;
+    margin-top: 100px;
+}
+#preco1,
+#preco2,
+#preco3 {
+    font-size: 27px;
+}
