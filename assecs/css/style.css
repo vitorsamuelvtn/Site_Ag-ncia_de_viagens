@@ -1,29 +1,27 @@
 @import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Beau+Rivage&display=swap');
 
-* {
-     font-family: "BJCree", serif;;
-}
 
 #logocabecalho67 {
     width: 300px;
     height: 180px;
-}
-#logocabecalho67  {
- display: flex;
- margin: 0 auto;
+    margin-left: 9%;
 }
 
+
 header {
-    background-color: #a8b18a;
+    background-color: #33658a;
+    width: 100%;
 }
 
 body {
-    background-color: #dad7cd !important;
+    background-color: #c0eaff !important;
 }
 
 #card1,
 #card2,
-#card3 {
+#card3,
+#card4 {
     border-radius: 25px;
 }
 .ofertas {
@@ -32,26 +30,25 @@ body {
 }
 .ofertas button {
     border-radius: 20px;
-    background-color: #344e41;
+    background-color: #2f4858;
+    border: none;
+    color: white;
+    padding: 2%;
 }
 .textoofertas{
-    padding: 6%;
+    padding: 3%;
 }
-.motivacaofoto img {
-    width: 1246px;
-    height: 447px;
-    margin-top: 110px;
-}
+
 
 .imagemfooter {
     display: flex;
-    margin: 0 auto;
     width: 300px;
     height: 180px;
+    margin: 0 auto;
 }
 
 #rodape {
-    background-color: #a8b18a;
+    background-color: #33658a;
     margin-top: 100px;
 }
 #preco1,
@@ -59,3 +56,31 @@ body {
 #preco3 {
     font-size: 27px;
 }
+#fototelacheia1{
+    display: flex;
+    margin: 0 auto;
+    width: 95%;
+    border-radius: 50px;
+    margin-top: 2%;
+
+}
+#fotogrande2 {
+    width: 100%;
+}
+
+
+.cardofertas {
+   margin-left: -5%;
+}
+.titulopqviajar {
+    padding: 3%;
+}
+.coisasfooter {
+    display: flex;
+    margin: 0 auto;
+}
+
+.ofertas button:hover {
+    background-color: #24343d;
+}
+
