@@ -1,21 +1,50 @@
+
 @import url('https://fonts.googleapis.com/css2?family=BJCree:wght@400;500;600;700&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Beau+Rivage&display=swap');
 
 
-#logocabecalho67 {
-    width: 300px;
-    height: 180px;
-    margin-left: 9%;
-}
-
-
-header {
+#cabecalho header {
     background-color: #33658a;
     width: 100%;
+    min-height: 120px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 6%;
+    gap: 20px;
+}
+
+/* LOGO */
+#logocabecalho67 {
+    width: 190px;
+    height: 110px;
+    object-fit: contain;
+    margin: 0;
+}
+
+/* MENU */
+#navlistas {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+}
+
+#navlistas .nav-link {
+    color: white;
+    font-size: 17px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+#navlistas .nav-link:hover {
+    color: #f4c95d;
 }
 
 body {
-    background-color: #c0eaff !important;
+    background-color: #e8f6fd !important;
 }
 
 #card1,
@@ -27,9 +56,10 @@ body {
 .ofertas {
     margin-left: 6%;
     
+   
 }
 .ofertas button {
-    border-radius: 20px;
+    border-radius: 8px;
     background-color: #2f4858;
     border: none;
     color: white;
@@ -57,12 +87,8 @@ body {
     font-size: 27px;
 }
 #fototelacheia1{
-    display: flex;
-    margin: 0 auto;
-    width: 95%;
-    border-radius: 50px;
-    margin-top: 2%;
-
+    width: 100%;
+    height: 30%;
 }
 #fotogrande2 {
     width: 100%;
@@ -77,10 +103,270 @@ body {
 }
 .coisasfooter {
     display: flex;
-    margin: 0 auto;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+    color: white;
 }
 
 .ofertas button:hover {
     background-color: #24343d;
 }
+
+#card1 p {
+    color: #16804a;
+}
+
+#card2 p {
+    color: #16804a;
+}
+
+#card3 p {
+    color: #16804a;
+}
+
+#card4 p {
+    color: #16804a;
+}
+
+#card5 p {
+    color: #16804a;
+}
+
+#card6 p {
+    color: #16804a;
+}
+
+.seguranca {
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+    padding: 3%;
+}
+.atendimento {
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+    padding: 3%;
+}
+.experiencias {
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+    padding: 3%;
+}
+
+.praticidade {
+    background-color: white;
+    border-radius: 30px;
+    text-align: center;
+    padding: 3%;
+}
+
+#botaoclima1,
+#botaoclima2,
+#botaoclima3,
+#botaoclima4,
+#botaoclima5,
+#botaoclima6 {
+    background-color: #f4c95d !important;
+    color: #33658a;
+}
+
+#card1, #card2, #card3, #card4, #card5, #card6 {
+    border-radius: 25px !important;
+    overflow: hidden;
+}
+.row {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.row .col {
+    width: 100%;
+}
+
+.row .card {
+    width: 100%;
+    max-width: 280px;
+    margin: auto;
+}
+
+#card1:hover {
+    animation: pulse 2s;
+}
+#card2:hover {
+    animation: pulse 2s;
+}
+#card3:hover {
+    animation: pulse 2s;
+}
+#card4:hover {
+    animation: pulse 2s;
+}
+#card5:hover {
+    animation: pulse 2s;
+}
+#card6:hover {
+    animation: pulse 2s;
+}
+
+#botaoclima1:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+#botaoclima2:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+#botaoclima3:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+#botaoclima4:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+#botaoclima5:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+#botaoclima6:hover{
+    background-color: #8b6504 !important;
+    color: white;
+}
+
+.card-body,
+.card-title,
+.card-text,
+.card-body h5,
+.card-body h6 {
+    color: #212529 !important;
+    opacity: 1 !important;
+}
+
+.imagemgrande {
+    position: relative;
+    width: 100%;
+}
+
+#fototelacheia1 {
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+.textosobreimagem {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    text-align: center;
+    color: white;
+    text-shadow: 2px 2px 5px black;
+}
+
+.textosobreimagem h1 {
+    font-size: 42px;
+}
+
+.textosobreimagem p {
+    font-size: 20px;
+}
+
+
+/* TABLETS E NOTEBOOKS MENORES */
+@media (max-width: 768px) {
+
+    /* Cabeçalho */
+    #cabecalho header {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #logocabecalho67 {
+        width: 150px;
+        height: 100px;
+    }
+
+    #navlistas {
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    /* Cards */
+    .ofertas .row {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Benefícios */
+    #pqviajarconosco .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    /* Rodapé */
+    .coisasfooter {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+}
+
+/* CELULARES */
+@media (max-width: 480px) {
+
+    /* Cabeçalho */
+    #cabecalho header {
+        flex-direction: column;
+    }
+
+    #navlistas {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* Cards */
+    .ofertas .row {
+        grid-template-columns: 1fr;
+    }
+
+    /* Benefícios */
+    #pqviajarconosco .grid {
+        grid-template-columns: 1fr;
+    }
+
+    /* Imagem principal */
+    #fototelacheia1 {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Rodapé */
+    .coisasfooter {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .imagemfooter {
+        max-width: 100%;
+    }
+}
+
+
+
+
+
+
+
+
+
 
