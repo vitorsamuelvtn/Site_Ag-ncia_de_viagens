@@ -14,7 +14,7 @@
     gap: 20px;
 }
 
-/* LOGO */
+
 #logocabecalho67 {
     width: 190px;
     height: 110px;
@@ -22,7 +22,7 @@
     margin: 0;
 }
 
-/* MENU */
+
 #navlistas {
     display: flex;
     align-items: center;
@@ -88,7 +88,8 @@ body {
 }
 #fototelacheia1{
     width: 100%;
-    height: 30%;
+    height: 35%;
+    margin-top: 4%;
 }
 #fotogrande2 {
     width: 100%;
@@ -164,12 +165,12 @@ body {
     padding: 3%;
 }
 
-#botaoclima1,
-#botaoclima2,
-#botaoclima3,
-#botaoclima4,
-#botaoclima5,
-#botaoclima6 {
+#botaocomprar1,
+#botaocomprar2,
+#botaocomprar3,
+#botaocomprar4,
+#botaocomprar5,
+#botaocomprar6 {
     background-color: #f4c95d !important;
     color: #33658a;
 }
@@ -213,32 +214,32 @@ body {
     animation: pulse 2s;
 }
 
-#botaoclima1:hover{
+#botaocomprar1:hover{
     background-color: #8b6504 !important;
     color: white;
 }
 
-#botaoclima2:hover{
+#botaocomprar2:hover{
     background-color: #8b6504 !important;
     color: white;
 }
 
-#botaoclima3:hover{
+#botaocomprar3:hover{
     background-color: #8b6504 !important;
     color: white;
 }
 
-#botaoclima4:hover{
+#botaocomprar4:hover{
     background-color: #8b6504 !important;
     color: white;
 }
 
-#botaoclima5:hover{
+#botaocomprar5:hover{
     background-color: #8b6504 !important;
     color: white;
 }
 
-#botaoclima6:hover{
+#botaocomprar6:hover{
     background-color: #8b6504 !important;
     color: white;
 }
@@ -252,10 +253,6 @@ body {
     opacity: 1 !important;
 }
 
-.imagemgrande {
-    position: relative;
-    width: 100%;
-}
 
 #fototelacheia1 {
     width: 100%;
@@ -264,30 +261,35 @@ body {
     display: block;
 }
 
-.textosobreimagem {
-    position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    width: 90%;
-    text-align: center;
+#botaodaapi {
+    width: 50%;
+    display: flex;
+    margin: 0 auto;
+    margin-top: 5%;
+}
+
+#botaodaapi button {
+    background-color: #2f4858;
     color: white;
-    text-shadow: 2px 2px 5px black;
 }
 
-.textosobreimagem h1 {
-    font-size: 42px;
+#botaoapi:hover {
+    animation: pulse 2s;
+    background-color: #162127;
 }
 
-.textosobreimagem p {
-    font-size: 20px;
+.tituloareaapi {
+    margin-top: 4%;
+    text-align: center;
 }
 
 
-/* TABLETS E NOTEBOOKS MENORES */
+
+
+
 @media (max-width: 768px) {
 
-    /* Cabeçalho */
+    
     #cabecalho header {
         flex-wrap: wrap;
         justify-content: center;
@@ -303,17 +305,16 @@ body {
         gap: 5px;
     }
 
-    /* Cards */
+  
     .ofertas .row {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Benefícios */
+   
     #pqviajarconosco .grid {
         grid-template-columns: repeat(2, 1fr);
     }
 
-    /* Rodapé */
     .coisasfooter {
         flex-wrap: wrap;
         justify-content: center;
@@ -321,10 +322,10 @@ body {
     }
 }
 
-/* CELULARES */
+
 @media (max-width: 480px) {
 
-    /* Cabeçalho */
+
     #cabecalho header {
         flex-direction: column;
     }
@@ -334,23 +335,23 @@ body {
         gap: 0;
     }
 
-    /* Cards */
+   
     .ofertas .row {
         grid-template-columns: 1fr;
     }
 
-    /* Benefícios */
+  
     #pqviajarconosco .grid {
         grid-template-columns: 1fr;
     }
 
-    /* Imagem principal */
+   
     #fototelacheia1 {
         width: 100%;
         height: auto;
     }
 
-    /* Rodapé */
+ 
     .coisasfooter {
         flex-direction: column;
         text-align: center;
