@@ -14,7 +14,7 @@
     gap: 20px;
 }
 
-/* LOGO */
+
 #logocabecalho67 {
     width: 190px;
     height: 110px;
@@ -22,7 +22,6 @@
     margin: 0;
 }
 
-/* MENU */
 #navlistas {
     display: flex;
     align-items: center;
@@ -33,13 +32,14 @@
 }
 
 #navlistas .nav-link {
-    color: white;
+    color: #31240a;
     font-size: 17px;
     font-weight: 500;
     transition: 0.3s;
 }
 
 #navlistas .nav-link:hover {
+    background-color: #212529;
     color: #f4c95d;
 }
 
@@ -208,19 +208,16 @@ body {
 
 
 
-.card-body,
-.card-title,
-.card-text,
-.card-body h5,
-.card-body h6 {
-    color: #212529 !important;
-    opacity: 1 !important;
-}
+
 
 #informacoesdaapi {
-    text-align: center;
     background-color: white;
     border-radius: 30px;
+    height: 60% !important;
+    width: 40%;
+    margin: 0 auto;
+    text-align: center;
+    margin-top: 5%;
 }
 #botaoapi {
     background-color: #33658a;
@@ -252,11 +249,32 @@ body {
 
 #botaoapi:hover {
     background-color: #2f4858;
+    animation: pulse 2s;
 }
 #inputdaapi:focus {
     border-color: #33658a;
     box-shadow: 0 0 5px #33658a;
     outline: none;
+}
+
+#informacoesdaapi img {
+    width:50px ;
+    height:auto ;
+}
+
+#botaoclima1,
+#botaoclima2,
+#botaoclima3,
+#botaoclima4,
+#botaoclima5,
+#botaoclima6 {
+    background-color: #33658a;
+    color: white;
+}
+
+#botaoclima1:hover {
+    background-color: #214163;
+    color: white;
 }
 
 
