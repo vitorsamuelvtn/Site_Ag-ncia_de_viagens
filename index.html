@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
-    <link rel="stylesheet" href="./assecs/css/style.css"
+    <link rel="stylesheet" href="./assecs/css/style.css">
     <link rel="icon" href="./assecs/images/logoagencia1.png">
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
@@ -155,8 +155,14 @@
 
         <div class="input-group" id="botaodaapi">
             <button class="btn-outline theme-secondary input-group-btn"  id="botaoapi" onclick="buscarclima()">Buscar</button>
-            <input type="text" class="form-control" placeholder="" aria-label="Example text with button addon" aria-describedby="button-addon">
+            <input type="text" id="inputdaapi" class="form-control" placeholder="" aria-label="Example text with button addon" aria-describedby="button-addon">
+        
         </div>
+
+        <div id="informacoesdaapi">
+
+        </div>
+
     </div>
 
     <section id="pqviajarconosco">
@@ -210,9 +216,84 @@
     
         
         
-<script src="../Site_Agência_de_viagens/assecs/javascript/script.js"></script>
+<script src="./assecs/javascript/script.js"></script>
 <script src="https://kit.fontawesome.com/c82a0885ba.js"></script>
 <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+    async function buscarclima() {
+    let cidade = document.getElementById("inputdaapi").value;
+
+    if(cidade === "") {
+        alert("Digite uma Cidade para Realizar a Pesquisa!");
+    } else {
+
+    let url = `https://geocoding-api.open-meteo.com/v1/search?name=${cidade}&count=1&language=pt&format=json`;
+
+    let resposta = await fetch(url);
+    let dados = await resposta.json();
+
+    console.log(dados)
+
+    console.log(resposta.status);
+
+    let latitude = dados.results[0].latitude;
+    let longitude = dados.results[0].longitude;
+
+    console.log(latitude);
+    console.log(longitude);
+
+    let url2 = `https://api.open-meteo.com/v1/forecast?latitude=${latitude}&longitude=${longitude}&current=temperature_2m,relative_humidity_2m,precipitation&daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=auto`
+
+    let resposta2 = await fetch(url2);
+    let dados2 = await resposta2.json();
+
+    console.log(dados2)
+
+    console.log(resposta.status);
+
+    let temperatura = dados2.current.temperature_2m;
+    let umidade = dados2.current.relative_humidity_2m;
+    let precipitacao = dados2.current.precipitation;
+
+    console.log(`${temperatura}°C`);
+
+    let conteudo = document.getElementById("informacoesdaapi");
+
+    conteudo.innerHTML = `<h4>Temperatura Atual: ${temperatura}°C</h4>
+                          <h4>Umidade Atual do Ar: ${umidade}%</h4>
+                          <h4>Precipitação Atual: ${precipitacao}mm</h4>`
+
+    }
+
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
 </body>
 </html>
