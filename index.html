@@ -61,90 +61,106 @@
             <div class="row row-cols-3 g-3">
 
                 <div class="col">
-                    <section class="card" id="card1">
-                        <img src="./assecs/images/copacabana.jpg" class="card-img-top" alt="..." id="primeiraimagem">
-                            <div class="card-body">
-                                <h4 class="card-title">Copacabana | RJ</h4>
-                                <h6 class="card-text">23/12/26 á 01/01/27</h6>
-                                <h5>A partir de</h5>
-                                <p id="preco1"><strong>12x R$ 202,67</strong></p>
-                                <button id="botaocomprar1" onclick="botaocomprar1()"><strong>Comprar</strong></button>
-                                <button id="botaoclima1" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
+    <section class="card" id="card1">
+        <img src="./assecs/images/copacabana.jpg" class="card-img-top" alt="..." id="primeiraimagem">
+        <div class="card-body">
+            <h4 class="card-title">Copacabana | RJ</h4>
+            <h6 class="card-text">23/12/26 á 01/01/27</h6>
+            <h5>A partir de</h5>
+            <p id="preco1"><strong>12x R$ 202,67</strong></p>
+            <button id="botaocomprar1" onclick="botaocomprar1()"><strong>Comprar</strong></button>
+            <button id="botaoclima1" onclick="botaoclima1('rio de janeiro', '2025-12-23', '2025-12-23', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
 
-            
-                <div class="col">
-                    <section class="card" id="card2">
-                        <img src="./assecs/images/betocarrero.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
-                            <div class="card-body">
-                                <h4 class="card-title">Beto Carrero | SC</h4>
-                                <h5 class="card-text">05/02/27 á 10/02/27</h5>
-                                <h5>A partir de</h5>
-                                <p id="preco2"><strong>10x R$ 152,45</strong></p>
-                                <button id="botaocomprar2" onclick="botaocomprar2()"><strong>Comprar</strong></button>
-                                <button id="botaoclima2" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
+<div class="col">
+    <section class="card" id="card2">
+        <img src="./assecs/images/betocarrero.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
+        <div class="card-body">
+            <h4 class="card-title">Beto Carrero | SC</h4>
+            <h5 class="card-text">05/02/27 á 10/02/27</h5>
+            <h5>A partir de</h5>
+            <p id="preco2"><strong>10x R$ 152,45</strong></p>
+            <button id="botaocomprar2" onclick="botaocomprar2()"><strong>Comprar</strong></button>
+            <button id="botaoclima2" onclick="botaoclima1('penha', '2025-02-05', '2025-02-05', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
 
-                <div class="col">
-                    <section class="card" id="card3">
-                        <img src="./assecs/images/maceio.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
-                            <div class="card-body">
-                                <h4 class="card-title">Maceío | AL</h4>
-                                <h5 class="card-text">01/07/27 á 08/07/27</h5>
-                                <h5>A partir de</h5>
-                                <p id="preco3"><strong>10x R$ 354,92</strong></p>
-                                <button id="botaocomprar3" onclick="botaocomprar3()"><strong>Comprar</strong></button>
-                                <button id="botaoclima3" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
+<div class="col">
+    <section class="card" id="card3">
+        <img src="./assecs/images/maceio.jpg" class="card-img-top" alt="Maceió">
+        <div class="card-body">
+            <h4 class="card-title">Maceió | AL</h4>
+            <h5 class="card-text">01/07/27 á 08/07/27</h5>
+            <h5>A partir de</h5>
+            <p id="preco3"><strong>10x R$ 354,92</strong></p>
+            <button id="botaocomprar3" onclick="botaocomprar3()"><strong>Comprar</strong></button>
+            <button id="botaoclima3" onclick="botaoclima1('maceio', '2025-07-01', '2025-07-01', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
 
-                 <div class="col">
-                    <section class="card" id="card4">
-                        <img src="./assecs/images/lencois.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
-                            <div class="card-body">
-                                <h4 class="card-title">Lençóis | MA</h4>
-                                <h5 class="card-text">18/03/27 á 26/03/27</h5>
-                                <h5>A partir de</h5>
-                                <p id="preco3"><strong>10x R$ 548,92</strong></p>
-                                <button id="botaocomprar4" onclick="botaocomprar4()"><strong>Comprar</strong></button>
-                                <button id="botaoclima4" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
+<div class="col">
+    <section class="card" id="card4">
+        <img src="./assecs/images/lencois.jpg" class="card-img-top" alt="Lençóis Maranhenses">
+        <div class="card-body">
+            <h4 class="card-title">Lençóis | MA</h4>
+            <h5 class="card-text">18/03/27 á 26/03/27</h5>
+            <h5>A partir de</h5>
+            <p id="preco4"><strong>10x R$ 548,92</strong></p>
+            <button id="botaocomprar4" onclick="botaocomprar4()"><strong>Comprar</strong></button>
+            <button id="botaoclima4" onclick="botaoclima1('santo amaro', '2025-03-18', '2025-03-18', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
 
-                <div class="col">
-                    <section class="card"  id="card5">
-                        <img src="./assecs/images/camposjordao.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
-                            <div class="card-body">
-                                <h4 class="card-title">Ca do Jordão | SP</h4>
-                                <h5 class="card-text">18/03/27 á 26/03/27</h5>
-                                <h5>A partir de</h5>
-                                <p id="preco3"><strong>10x R$ 548,92</strong></p>
-                                <button id="botaocomprar5" onclick="botaocomprar5()"><strong>Comprar</strong></button>
-                                <button id="botaoclima5" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
+<div class="col">
+    <section class="card" id="card5">
+        <img src="./assecs/images/camposjordao.jpg" class="card-img-top" alt="Campos do Jordão">
+        <div class="card-body">
+            <h4 class="card-title">Campos do Jordão | SP</h4>
+            <h5 class="card-text">18/03/27 á 26/03/27</h5>
+            <h5>A partir de</h5>
+            <p id="preco5"><strong>10x R$ 548,92</strong></p>
+            <button id="botaocomprar5" onclick="botaocomprar5()"><strong>Comprar</strong></button>
+            <button id="botaoclima5" onclick="botaoclima1('penha', '2025-02-05', '2025-02-05', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
 
-                <div class="col">
-                    <section class="card" id="card6">
-                        <img src="./assecs/images/mineirao.jpg" class="card-img-top" alt="Beto Carrero oferta foto">
-                            <div class="card-body">
-                                <h4 class="card-title">Mineirão | BH</h4>
-                                <h5 class="card-text">18/03/27 á 26/03/27</h5>
-                                <h5>A partir de</h5>
-                                <p id="preco3"><strong>2x R$ 56,50</strong></p>
-                                <button id="botaocomprar6" onclick="botaocomprar6()"><strong>Comprar</strong></button>
-                                <button id="botaoclima6" onclick="botaoclima1()"><strong>Histórico do Clima</strong></button>
-                            </div>
-                    </section>
-                </div>
-            </div>
+<div class="col">
+    <section class="card" id="card6">
+        <img src="./assecs/images/mineirao.jpg" class="card-img-top" alt="Mineirão">
+        <div class="card-body">
+            <h4 class="card-title">Mineirão | BH</h4>
+            <h5 class="card-text">18/03/27 á 26/03/27</h5>
+            <h5>A partir de</h5>
+            <p id="preco6"><strong>2x R$ 56,50</strong></p>
+            <button id="botaocomprar6" onclick="botaocomprar6()"><strong>Comprar</strong></button>
+            <button id="botaoclima6" onclick="botaoclima1('belo horizonte', '2025-03-18', '2025-03-18', this)">
+                <strong>Histórico do Clima</strong>
+            </button>
+            <div class="resultado-historico"></div>
+        </div>
+    </section>
+</div>
   
         </section>
     </div>
@@ -474,14 +490,54 @@ function botaocomprar6(){
     };
 }
 
-function botaoclima1() {
-    
-const url3 = `https://archive-api.open-meteo.com/v1/archive?latitude=-22,952549&longitude=-43.215027&start_date=2026-12-23&end_date=2026-12-23&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=America/Sao_Paulo`
-const resposta3 =  fetch(url3);
-const dados3 =  resposta3.json();
 
-console.log(resposta3);
 
+async function botaoclima1(cidade, dataInicial, dataFinal, botao) {
+
+    const card = botao.closest(".card");
+    const conteudo = card.querySelector(".resultado-historico");
+
+    try {
+
+        
+        let url = `https://geocoding-api.open-meteo.com/v1/search?name=${cidade}&count=1&language=pt&format=json`;
+
+        let resposta = await fetch(url);
+        let dados = await resposta.json();
+
+        let latitude = dados.results[0].latitude;
+        let longitude = dados.results[0].longitude;
+
+      
+        let url2 = `https://archive-api.open-meteo.com/v1/archive?latitude=${latitude}&longitude=${longitude}&start_date=${dataInicial}&end_date=${dataFinal}&daily=temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=auto`;
+
+        let resposta2 = await fetch(url2);
+        let dados2 = await resposta2.json();
+
+      
+        let resultado = `<h5>Histórico de ${cidade}</h5>`;
+
+        console.log("Data inicial:", dataInicial);
+console.log("Data final:", dataFinal);
+
+        for (let i = 0; i < dados2.daily.time.length; i++) {
+            console.log(dados2.daily.time[i]);
+
+            resultado += `
+                <p>Data: ${dados2.daily.time[i]}</p>
+                <p>Temperatura máxima: ${dados2.daily.temperature_2m_max[i]}°C</p>
+                <p>Temperatura mínima: ${dados2.daily.temperature_2m_min[i]}°C</p>
+                <p>Chuva: ${dados2.daily.precipitation_sum[i]} mm</p>
+                <hr>
+            `;
+        }
+
+        conteudo.innerHTML = resultado;
+
+    } catch (erro) {
+        console.log("Erro ao buscar clima:", erro);
+        conteudo.innerHTML = "Não foi possível consultar o clima.";
+    }
 }
 
 
